@@ -24,7 +24,7 @@ def wait_for_health():
             status, body = request("GET", "/health")
             if status == 200 and body == {"status": "ok", "db": "ok"}:
                 return
-        except (URLError, TimeoutError):
+        except (URLError, TimeoutError, ConnectionResetError):
             pass
         time.sleep(2)
 
