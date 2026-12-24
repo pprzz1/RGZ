@@ -20,3 +20,5 @@ Swagger: http://localhost:8000/docs
 ```powershell
 docker compose down
 ```
+
+Для запуска нужны Docker и Docker Compose.
